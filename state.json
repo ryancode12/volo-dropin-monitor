@@ -1,6 +1,16 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "a82e63b9fd98ee87ac1be911",
+      "title": "Drop In Tomorrow Wednesday - Soccer 5WKs - Lodo Metro State - Regency Athletic Complex Tomorrow 12/2 · 8:10PM - 8:55PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
+      "day": "Wednesday",
+      "time": "8:10pm",
+      "location": "Regency Athletic Complex",
+      "url": "https://www.volosports.com/game/1c6474e8-a03e-4cfb-b13e-d3cfdd3a4d0a",
+      "spots": 1
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12",
   "basketball": {
