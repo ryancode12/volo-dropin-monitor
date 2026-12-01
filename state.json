@@ -1,6 +1,16 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "34826675ed8e3f3fefbb8497",
+      "title": "Drop In Today Tuesday -Indoor 5v5 Coed Soccer - Ruby Hill Soccer Post Today 12/1 · 6:10PM - 6:55PM Member pricing $10 $FREE/player Coed All Skills 5v5 1 spot",
+      "day": "Tuesday",
+      "time": "6:10pm",
+      "location": "Ruby Hill Soccer Post",
+      "url": "https://www.volosports.com/game/f102d34c-16eb-44ad-a3ea-f4745ab0793b",
+      "spots": 1
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12",
   "basketball": {
