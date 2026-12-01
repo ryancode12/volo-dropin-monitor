@@ -2,29 +2,30 @@
   "initialized": true,
   "current": [
     {
-      "id": "34826675ed8e3f3fefbb8497",
-      "title": "Drop In Today Tuesday -Indoor 5v5 Coed Soccer - Ruby Hill Soccer Post Today 12/1 · 6:10PM - 6:55PM Member pricing $10 $FREE/player Coed All Skills 5v5 1 spot",
-      "day": "Tuesday",
-      "time": "6:10pm",
-      "location": "Ruby Hill Soccer Post",
-      "url": "https://www.volosports.com/game/f102d34c-16eb-44ad-a3ea-f4745ab0793b",
-      "spots": 1
-    },
-    {
       "id": "a82e63b9fd98ee87ac1be911",
-      "title": "Drop In Tomorrow Wednesday - Soccer 5WKs - Lodo Metro State - Regency Athletic Complex Tomorrow 12/2 · 8:10PM - 8:55PM Member pricing $10 $FREE/player Coed All Skills 7v7 2 spots",
+      "title": "Drop In Tomorrow Wednesday - Soccer 5WKs - Lodo Metro State - Regency Athletic Complex Tomorrow 12/2 · 8:10PM - 8:55PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
       "day": "Wednesday",
       "time": "8:10pm",
       "location": "Regency Athletic Complex",
       "url": "https://www.volosports.com/game/1c6474e8-a03e-4cfb-b13e-d3cfdd3a4d0a",
-      "spots": 2
+      "spots": 1
     }
   ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12",
   "basketball": {
     "initialized": true,
-    "current": [],
+    "current": [
+      {
+        "id": "170e65af2137a984e5ab29c8",
+        "title": "Drop In Sunday Sunday - Basketball - RiNo Volo Sports Arena 12/6 · 3PM - 3:50PM Member pricing $10 $FREE/player Men Social/Beginner 5v5 3 spots",
+        "day": "Sunday",
+        "time": "3:00pm",
+        "location": "RiNo Volo Sports Arena",
+        "url": "https://www.volosports.com/game/9db77a0f-3c41-489a-90b7-849a75ce2fbf",
+        "spots": 3
+      }
+    ],
     "lastErrorDate": null
   }
 }
