@@ -109,9 +109,15 @@ function parseEventDetails(text) {
 function stableId(match) {
   const url = cleanUrl(match.url);
   const parsed = new URL(url);
+  // Volo can reuse a game URL for later occurrences. Include the displayed
+  // calendar date so a newly opened future session gets a fresh alert.
+  const eventDate =
+    match.title.match(/\b(?:0?[1-9]|1[0-2])\/(?:0?[1-9]|[12]\d|3[01])(?:\/\d{2,4})?\b/)?.[0] ??
+    match.title.match(/\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}(?:st|nd|rd|th)?\b/i)?.[0] ??
+    "date-unknown";
   const identity = /discover/i.test(parsed.pathname)
-    ? `${match.day}|${match.time}|${match.location}`
-    : url;
+    ? `${match.day}|${match.time}|${match.location}|${eventDate}`
+    : `${url}|${eventDate}|${match.time}`;
   return createHash("sha256").update(identity).digest("hex").slice(0, 24);
 }
 
@@ -252,7 +258,7 @@ async function scrapeMatches() {
       const looksRelevant = (text) => {
         const spots = availableSpots(text);
         return (
-          /\bsoccer\b/i.test(text) &&
+          /\b(?:soccer|futsal)\b/i.test(text) &&
           /\bdrop[\s-]*in\b/i.test(text) &&
           spots !== null &&
           spots > 0 &&
