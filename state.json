@@ -2,21 +2,21 @@
   "initialized": true,
   "current": [
     {
-      "id": "8dcdae3b5de4b826364b53dc",
-      "title": "Drop In Monday Sunday - Soccer - Cherry Creek / Glendale Infinity Park 1/4 · 5:30PM - 6:15PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
-      "day": "Monday",
-      "time": "5:30pm",
-      "location": "Cherry Creek / Glendale Infinity Park",
-      "url": "https://www.volosports.com/game/5c6bf135-0a1f-4d85-9453-02c9e6ce19e1",
-      "spots": 1
-    },
-    {
       "id": "7a82c39ed6a53f1c1dbb2cf2",
       "title": "Drop In Sunday Sunday - Soccer - Cherry Creek / Glendale Infinity Park 1/3 · 4:45PM - 5:30PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
       "day": "Sunday",
       "time": "4:45pm",
       "location": "Cherry Creek / Glendale Infinity Park",
       "url": "https://www.volosports.com/game/722086fd-c45c-4e1e-a8d9-f09780ade3d4",
+      "spots": 1
+    },
+    {
+      "id": "229fe6b3b5a979d4dff383ff",
+      "title": "Drop In Sunday Sunday - Soccer - Cherry Creek / Glendale Infinity Park 1/3 · 5:30PM - 6:15PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
+      "day": "Sunday",
+      "time": "5:30pm",
+      "location": "Cherry Creek / Glendale Infinity Park",
+      "url": "https://www.volosports.com/game/5c6bf135-0a1f-4d85-9453-02c9e6ce19e1",
       "spots": 1
     }
   ],
@@ -25,6 +25,6 @@
   "basketball": {
     "initialized": true,
     "current": [],
-    "lastErrorDate": "2026-12-10"
+    "lastErrorDate": null
   }
 }
