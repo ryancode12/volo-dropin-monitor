@@ -2,12 +2,30 @@
   "initialized": true,
   "current": [
     {
+      "id": "1f160f0783d6508cdf27e6ec",
+      "title": "Drop In Sunday Sunday - Coed Futsal - RiNo Volo Sports Arena 12/13 · 4:30PM - 5:15PM Member pricing $10 $FREE/player Coed All Skills 5v5 1 spot",
+      "day": "Sunday",
+      "time": "4:30pm",
+      "location": "RiNo Volo Sports Arena",
+      "url": "https://www.volosports.com/game/e114214d-900f-44f2-b115-abc3a2176ae6",
+      "spots": 1
+    },
+    {
       "id": "7a82c39ed6a53f1c1dbb2cf2",
       "title": "Drop In Sunday Sunday - Soccer - Cherry Creek / Glendale Infinity Park 1/3 · 4:45PM - 5:30PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
       "day": "Sunday",
       "time": "4:45pm",
       "location": "Cherry Creek / Glendale Infinity Park",
       "url": "https://www.volosports.com/game/722086fd-c45c-4e1e-a8d9-f09780ade3d4",
+      "spots": 1
+    },
+    {
+      "id": "d737db2190346fd9d9f59142",
+      "title": "Drop In Sunday Sunday - Coed Futsal - RiNo Volo Sports Arena 12/13 · 5:15PM - 6PM Member pricing $10 $FREE/player Coed All Skills 5v5 1 spot",
+      "day": "Sunday",
+      "time": "5:15pm",
+      "location": "RiNo Volo Sports Arena",
+      "url": "https://www.volosports.com/game/774f1f14-db89-4d50-a24f-88b42cd6a94e",
       "spots": 1
     },
     {
