@@ -24,17 +24,7 @@
   "keepaliveMonth": "2026-12",
   "basketball": {
     "initialized": true,
-    "current": [
-      {
-        "id": "0cd8e7c3c3d824c6d1d7f36e",
-        "title": "Drop In Today Sunday - Basketball - RiNo Volo Sports Arena Today 12/13 · 8PM - 8:50PM Member pricing $10 $FREE/player Men Social/Beginner 5v5 2 spots",
-        "day": "Sunday",
-        "time": "8:00pm",
-        "location": "RiNo Volo Sports Arena",
-        "url": "https://www.volosports.com/game/345167be-6ff6-43c7-95c3-1344ef7ead2e",
-        "spots": 2
-      }
-    ],
+    "current": [],
     "lastErrorDate": null
   }
 }
