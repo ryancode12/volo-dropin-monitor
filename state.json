@@ -42,7 +42,17 @@
   "keepaliveMonth": "2026-12",
   "basketball": {
     "initialized": true,
-    "current": [],
+    "current": [
+      {
+        "id": "070df07fba48fbe9b5ea29ab",
+        "title": "Drop In Tomorrow Tuesday - Basketball - DU Area University of Denver - Gates Fieldhouse Tomorrow 12/15 · 9PM - 9:50PM Member pricing $10 $FREE/player Men Skills (2) 5v5 1 spot",
+        "day": "Tuesday",
+        "time": "9:00pm",
+        "location": "Gates Fieldhouse",
+        "url": "https://www.volosports.com/game/e87bcdfc-deb4-4caa-a5da-fad188af8a7b",
+        "spots": 1
+      }
+    ],
     "lastErrorDate": null
   }
 }
