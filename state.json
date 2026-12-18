@@ -1,16 +1,6 @@
 {
   "initialized": true,
-  "current": [
-    {
-      "id": "043165b8e3df6dddac18c712",
-      "title": "Drop In Thursday Thursday - Soccer - DU Area University of Denver - Diane Wendt Field 1/7 · 8:25PM - 9:10PM Member pricing $10 $FREE/player Coed Skills (2) 7v7 1 spot",
-      "day": "Thursday",
-      "time": "8:25pm",
-      "location": "Diane Wendt Field",
-      "url": "https://www.volosports.com/game/b7fdac95-920a-45c9-822d-86d5e5d9c70b",
-      "spots": 1
-    }
-  ],
+  "current": [],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12",
   "basketball": {
