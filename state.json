@@ -2,6 +2,15 @@
   "initialized": true,
   "current": [
     {
+      "id": "5f6a5489afbb6ac26191660c",
+      "title": "Drop In Today Thursday - Soccer - DU Area University of Denver - Diane Wendt Field Today 12/17 · 8:40PM - 9:25PM Member pricing $10 $FREE/player Coed Skills (2) 7v7 3 spots",
+      "day": "Thursday",
+      "time": "8:40pm",
+      "location": "Diane Wendt Field",
+      "url": "https://www.volosports.com/game/1e2dad4a-1abe-4c09-a9e1-183aa5552b4f",
+      "spots": 3
+    },
+    {
       "id": "365dfb58ea571ae369a18073",
       "title": "Drop In Today Thursday - Soccer - DU Area University of Denver - Diane Wendt Field Today 12/17 · 9:25PM - 10:10PM Member pricing $10 $FREE/player Coed Skills (2) 7v7 2 spots",
       "day": "Thursday",
@@ -12,12 +21,12 @@
     },
     {
       "id": "ec83d5215d90c6cb6847da1f",
-      "title": "Drop In Today Thursday - Soccer - DU Area University of Denver - Diane Wendt Field Today 12/17 · 9:25PM - 10:10PM Member pricing $10 $FREE/player Coed Skills (2) 7v7 3 spots",
+      "title": "Drop In Today Thursday - Soccer - DU Area University of Denver - Diane Wendt Field Today 12/17 · 9:25PM - 10:10PM Member pricing $10 $FREE/player Coed Skills (2) 7v7 4 spots",
       "day": "Thursday",
       "time": "9:25pm",
       "location": "Diane Wendt Field",
       "url": "https://www.volosports.com/game/954fe775-0dcf-4242-a1a7-e3bd1974d550",
-      "spots": 3
+      "spots": 4
     }
   ],
   "lastErrorDate": null,
