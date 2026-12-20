@@ -2,6 +2,15 @@
   "initialized": true,
   "current": [
     {
+      "id": "ac5abc7b2761c2060d3a437a",
+      "title": "Drop In Today Sunday - Soccer - Cherry Creek / Glendale Infinity Park Today 12/20 · 4PM - 4:45PM Member pricing $10 $FREE/player Coed All Skills 7v7 4 spots",
+      "day": "Sunday",
+      "time": "4:00pm",
+      "location": "Cherry Creek / Glendale Infinity Park",
+      "url": "https://www.volosports.com/game/b2445d18-3b57-432c-9ae6-ff506d6a5bf7",
+      "spots": 4
+    },
+    {
       "id": "6a4fd303a8af1082566d526d",
       "title": "Drop In Today Sunday - Soccer - Cherry Creek / Glendale Infinity Park Today 12/20 · 4:45PM - 5:30PM Member pricing $10 $FREE/player Coed All Skills 7v7 1 spot",
       "day": "Sunday",
@@ -21,11 +30,20 @@
     },
     {
       "id": "ebf01ecfbd52a403826d4152",
-      "title": "Drop In Today Sunday - Soccer - Cherry Creek / Glendale Infinity Park Today 12/20 · 5:30PM - 6:15PM Member pricing $10 $FREE/player Coed All Skills 7v7 3 spots",
+      "title": "Drop In Today Sunday - Soccer - Cherry Creek / Glendale Infinity Park Today 12/20 · 5:30PM - 6:15PM Member pricing $10 $FREE/player Coed All Skills 7v7 4 spots",
       "day": "Sunday",
       "time": "5:30pm",
       "location": "Cherry Creek / Glendale Infinity Park",
       "url": "https://www.volosports.com/game/3e0ef621-e155-46fc-8b0a-b014f5d79218",
+      "spots": 4
+    },
+    {
+      "id": "18fb9c0fd47f515866ad6896",
+      "title": "Drop In Today Sunday - Soccer - Cherry Creek / Glendale Infinity Park Today 12/20 · 5:30PM - 6:15PM Member pricing $10 $FREE/player Coed All Skills 7v7 3 spots",
+      "day": "Sunday",
+      "time": "5:30pm",
+      "location": "Cherry Creek / Glendale Infinity Park",
+      "url": "https://www.volosports.com/game/a49bb7ea-0dcd-4c86-ad80-01a4622ae9cf",
       "spots": 3
     }
   ],
